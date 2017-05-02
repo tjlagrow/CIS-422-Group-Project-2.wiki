@@ -1,0 +1,1 @@
+These are the meeting minutes from the second project of CIS 422, recorded by Randy Chen.
