@@ -28,7 +28,7 @@ Daniel Su
 
 Welcome to the team!
 
-**5-4-17** 
+**5-4-17**  
 Je couldn't make the meeting at the last minute.
 Decided to use something similar to the SnapIt! app for the image tagging.  
 Still testing out different recipe APIs.
