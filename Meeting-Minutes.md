@@ -1,6 +1,8 @@
-These are the meeting minutes from the second project of CIS 422, recorded by Randy Chen.
-**5-1-17**
-_Outline of Application:_
+These are the meeting minutes from the second project of CIS 422, recorded by Randy Chen.  
+
+**5-1-17**  
+
+_Outline of Application:_  
 
 Back-end: 
 Image Processing API
