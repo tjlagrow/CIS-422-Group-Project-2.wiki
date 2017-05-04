@@ -4,20 +4,20 @@ These are the meeting minutes from the second project of CIS 422, recorded by Ra
 
 _Outline of Application:_  
 
-Back-end: 
-Image Processing API
-Tagging
+Back-end:  
+Image Processing API  
+Tagging  
 Sort by food  
-Call Yummly/ Recipe API 
-Recipes Text list Picture of food? 
+Call Yummly/ Recipe API  
+Recipes Text; list; Picture of food? 
 
-Inputs:
--Pictures, interface, input
-Check/confirm valid food
-Display results. Other User choices.
+Front-end:  
+Pictures, interface, input  
+Check/confirm valid food  
+Display results. Other User choices.  
 
-_For next Meeting Thurs 5/4 11:30 AM_ 
-group: slides for presentation 
-TJ: Looking up recipe APIs How they work (what's the I/O of the data?) 
-Randy: Understanding capabilities of image tagging APIs; Set up slack 
+_For next Meeting Thurs 5/4 11:30 AM_  
+group: slides for presentation   
+TJ: Looking up recipe APIs How they work (what's the I/O of the data?)   
+Randy: Understanding capabilities of image tagging APIs; Set up slack   
 Je Min: Figure out the flow of the app; What will the user want in such an app?
