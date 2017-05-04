@@ -29,3 +29,18 @@ Daniel Su
 Welcome to the team!
 
 **5-4-17** 
+Je couldn't make the meeting at the last minute.
+Decided to use something similar to the SnapIt! app for the image tagging.  
+Still testing out different recipe APIs.
+Daniel will be working out a balsamiq mock up over the coming weekend.
+
+_TODO for next meeting:_  
+Demo Image Tagging(R)  
+Demo Recipe generations(T)  
+Need:: form input/output  
+Start front end  
+If given toy data, what will be displayed in each step of app  
+Mock-up of pages.
+
+**5-6-17**  
+
