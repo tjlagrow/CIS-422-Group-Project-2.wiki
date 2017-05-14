@@ -37,10 +37,24 @@ Daniel will be working out a balsamiq mock up over the coming weekend.
 _TODO for next meeting:_  
 Demo Image Tagging(R)  
 Demo Recipe generations(T)  
-Need:: form input/output  
+Need: form input/output  
 Start front end  
 If given toy data, what will be displayed in each step of app  
 Mock-up of pages.
 
-**5-6-17**  
+**5-9-17**
+Met to update each other on progress.  
+We have yet to decide on which API we should use for processing the image.  
+Je and Daniel are working on the mock-ups on Balsamiq.  
+
+**5-11-17**  
+Everyone studied for midterms and had other homework to do.  
+
+_TODO for next meeting:_  
+Integrate back-end of image-processing with front end of application.  
+
+**5-14-17**
+
+
+_TODO for next meeting:_  
 
