@@ -49,6 +49,24 @@ Je and Daniel are working on the mock-ups on Balsamiq.
 
 **5-11-17**  
 Everyone studied for midterms and had other homework to do.  
+We were able to set a regular schedules for meeting.  
+From the drawing board:  
+<>Front end:  
+->Start Screen  
+  ->Need Server -> using PythonAnywhere
+->TODO:
+  ->Stub image upload  
+  ->Stub ingredients  
+  ->Stub recipe JSON
+<>Images:
+->Format of output?  
+  ->array of ingredients.
+->How to delineate ingredients via words?
+<>Recipes:
+->MVP: list of ingredients.
+->List of potential recipes.
+  ->w/ lists of instructions.
+->350k+ recipes pool.
 
 _TODO for next meeting:_  
 Integrate back-end of image-processing with front end of application.  
