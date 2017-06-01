@@ -71,14 +71,14 @@ From the drawing board:
 _TODO for next meeting:_  
 Integrate back-end of image-processing with front end of application.  
 
-**5-14-17**
-back-end of application works as standalone image-processing program.
+**5-14-17**  
+Back-end of application works as standalone image-processing program.
 Images can be tagged. Output to JSON file implemented.
 
 _TODO for next meeting:_  
 Integrate back-end of voice-processing with front end of application.  
 
-**5-16-17**
+**5-16-17**  
 Recipe API working as intended and as standalone program.
 Output still needs to be configure so that front-end
 can use the data well.
@@ -87,7 +87,7 @@ _TODO for next meeting:_
 Clean up code which generates the recipes.
 Integrate recipe generation with the front end
 
-**5-18-17**
+**5-18-17**  
 Found a couple of voice-recognition APIs which can be used
 and combined with the Clarifai API to help users produce
 a more accurate list of ingredients.
