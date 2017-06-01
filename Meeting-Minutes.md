@@ -97,7 +97,7 @@ _TODO for next meeting:_
 Confirm which speech recognition API will be used to capture voice.
 Begin documentation of tutorials and requirements for app usage.
 
-**5-23-17**
+**5-23-17**  
 Testing of the speech recognition API has begun.
 Front-end cleaned up a few bugs with displaying the table
 of food recommendations.
@@ -107,19 +107,19 @@ _TODO for next meeting:_
 Implement a way to record audio once the user is done uploading images.
 look into integrating the recipe API with the front end.
 
-**5-25-17**
+**5-25-17**  
 Worked out the use of loading screens for the application.
 May throw loading screens away depending on how clear visual indicators are of the app running.
 
 _TODO for next meeting:_
 Will hold group hackathons to ensure full functionality is reached.  
 
-**5-30-17**
+**5-30-17**  
 Group hackathon day. 
 Front end is nearly complete. 
 Buttons working as intended.
 
-**5-31-17**
+**5-31-17**  
 Group hackathon day.
 Recipe API integrated with the front end of the application.
 Working to get the speech API working as intended.
