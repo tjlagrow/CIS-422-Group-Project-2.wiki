@@ -72,7 +72,58 @@ _TODO for next meeting:_
 Integrate back-end of image-processing with front end of application.  
 
 **5-14-17**
-
+back-end of application works as standalone image-processing program.
+Images can be tagged. Output to JSON file implemented.
 
 _TODO for next meeting:_  
+Integrate back-end of voice-processing with front end of application.  
 
+**5-16-17**
+Recipe API working as intended and as standalone program.
+Output still needs to be configure so that front-end
+can use the data well.
+
+_TODO for next meeting:_  
+Clean up code which generates the recipes.
+Integrate recipe generation with the front end
+
+**5-18-17**
+Found a couple of voice-recognition APIs which can be used
+and combined with the Clarifai API to help users produce
+a more accurate list of ingredients.
+Still working on parsing the response from the recipe API.
+
+_TODO for next meeting:_  
+Confirm which speech recognition API will be used to capture voice.
+Begin documentation of tutorials and requirements for app usage.
+
+**5-23-17**
+Testing of the speech recognition API has begun.
+Front-end cleaned up a few bugs with displaying the table
+of food recommendations.
+Image-processing API integrated with the front-end.
+
+_TODO for next meeting:_  
+Implement a way to record audio once the user is done uploading images.
+look into integrating the recipe API with the front end.
+
+**5-25-17**
+Worked out the use of loading screens for the application.
+May throw loading screens away depending on how clear visual indicators are of the app running.
+
+_TODO for next meeting:_
+Will hold group hackathons to ensure full functionality is reached.  
+
+**5-30-17**
+Group hackathon day. 
+Front end is nearly complete. 
+Buttons working as intended.
+
+**5-31-17**
+Group hackathon day.
+Recipe API integrated with the front end of the application.
+Working to get the speech API working as intended.
+
+**6-1-17**
+Testing app
+Finishing up documentation
