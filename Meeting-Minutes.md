@@ -124,6 +124,6 @@ Group hackathon day.
 Recipe API integrated with the front end of the application.
 Working to get the speech API working as intended.
 
-**6-1-17**
-Testing app
+**6-1-17**  
+Testing app  
 Finishing up documentation
