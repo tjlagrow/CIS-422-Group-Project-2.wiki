@@ -2,8 +2,8 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 
 # Minimum Viable Product (MVP)
 ### Front-End
-* 
-* 
+* Taking or upload pictures from your mobile devices 
+* Gives user recipes for the food
 ### Back-End
 
 * 
