@@ -2,9 +2,9 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 
 # Minimum Viable Product (MVP)
 ### Front-End
-* Upload pictures from your computer  
-* Let the user confirm their foods
-* Gives user recipes for the food
+* Upload pictures from your computer/mobile phone
+* Let the user confirm the ingredients the Visual AI found
+* Return to the user recipes using the ingredients they confirmed
 ### Back-End
 
 * Isolated Python programs which work on their own
