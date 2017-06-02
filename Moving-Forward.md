@@ -1,1 +1,12 @@
-We hope to add more features in future iterations. 
+# Features We Want to Add in Future Iterations
+## Ingredients Input by Voice
+Coming very soon, there will be an additional feature which will allow the user to speak into their device which ingredients they have and the application will recognize the foods stated in their speech. The spoken ingredients will be matched with the ingredients seen by the application, and then the confirmed set of foods will be sent to the Recipes API.
+
+## Multiple Concurrent Users
+Eventually, we want multiple users to be able to sign in to the application and be using our app at the same time.
+We want our product to be available for use on demand by whomever, whenever.
+
+## User Preferences
+We hope to be able to allow users to filter their results before getting recipes through selecting certain criteria 
+to filter their results. These criteria include, but are not limited to: origin of dish, allergy specifications, 
+level of spice, etc.
