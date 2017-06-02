@@ -2,25 +2,26 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 
 # Minimum Viable Product (MVP)
 ### Front-End
-* Taking or upload pictures from your mobile devices 
+* Upload pictures from your computer  
+* Let the user confirm their foods
 * Gives user recipes for the food
 ### Back-End
 
-* 
-* 
+* Isolated Python programs which work on their own
+* Separation of programs by API.
 # Ideal
 
 ### Front-End
 
 * MVP
-* Speech API for choosing the ingredients
-* 
+* Use by multiple users at once on their mobile devices.
+* Let user filter what kinds of dishes they would like to get recipes for.
 ### Back-End
 
 * MVP
-* 
-* 
-* 
+* API programs which are functional on their own
+* An image-processing API program that can be easily extracted as a module
+* A recipe-generating API program that can be easily extracted as a module
 # Final Product
 ### Front-End
 
