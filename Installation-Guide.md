@@ -24,7 +24,7 @@ chmod +x install.sh
 (Note: the install script requires Ubuntu, Mint or any Linux system that supports apt-get, Python)
 
 ### What you will need for a knowledgeable users:
-- Python3
+- Python2.7
 - JavaScript
 
 ## How to install Python
