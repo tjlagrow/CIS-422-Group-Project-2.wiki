@@ -13,7 +13,7 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 ### Front-End
 
 * MVP
-*
+* Speech API for choosing the ingredients
 * 
 ### Back-End
 
