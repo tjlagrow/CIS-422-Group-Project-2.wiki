@@ -40,7 +40,7 @@ https://clarifai-python.readthedocs.io/en/v2.0.21/install/
 
 ## How to get the Spoonacular API key from Mashape
 Go to https://market.mashape.com/spoonacular/ and follow the instructions to sign up
-*WARNING! You'll need to put in a credit card*
+- *WARNING! You'll need to put in a credit card*
 
 ## How to Clone our Repo
 ```
