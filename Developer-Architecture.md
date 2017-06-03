@@ -3,9 +3,10 @@ The developers' guide to using "name of App". This document includes the design 
 ## Concept
 
 ### Front-End
+Upon creating the front-end, we want to ensure there was friendly, easy to use and light-weight application skin. We use Bootstrap due to the large variety of classes, style, and icon we can utilized in creating a dynamic application. Along with Bootstrap, we used CSS for styling, and JS JQuery for slight more heavy function calls. 
 
-(//TODO Dan and Je)
-
+As for the demo, we decided to take advantage of free flask hosting on pythonanywhere. Pythonanywhere will host our flask web-application. Within this hosted system, there are a lot of included modules and we are also have the ability to install additional ones. By having an open hosted web-app, we can allow users to test the app in real-time.
+Although, there are limitation with pythonanywhere such as no being about to run pyaudio, which affects us demoing an audio supported MVP. 
 ### Back-End
 
 #### Clarifai
