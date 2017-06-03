@@ -9,8 +9,10 @@ As for the demo, we decided to take advantage of free flask hosting on pythonany
 Although, there are limitation with pythonanywhere such as no being about to run pyaudio, which affects us demoing an audio supported MVP. 
 ### Back-End
 
-#### Clarifai
-(//TODO Randy)
+#### Clarifai  
+Clarifai was selected as our API of choice for several reasons. First, one could sign up for Clarifai and obtain a client ID and key for free, without having to enter credit card information. In terms of security risks, this API was the sfaest for our (and our users') wallets. Second, Clarifai is relatively simple to set up. On just needs to install Clarifai and configure the credentials (which they can get for free), and then they are set to use the Clarifai Image Recognition API. Last, but not least, Clarifai has a specific Food Model, which can look at certain dishes and determine the dishes' main ingredients. We use the food model to account for when users might take pictures of their leftovers, which are often mixed masses of ingredients rather than clearly separated foods. 
+
+Clarifai gives us a response of 20 recommendations for each photo, but certainty and accuracy falls off past the fifth suggested ingredient. Because of that, we decided to take the five best tags of each image, and almost all of the time, the actual food(s) in the photo matches what is in the top five suggestions.
 
 #### Spoonacular
 
