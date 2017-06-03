@@ -37,4 +37,3 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 * An image-processing API program that can be easily extracted as a module
 * A recipe-generating API program that can be easily extracted as a module
 
-# //TODO finish in total
