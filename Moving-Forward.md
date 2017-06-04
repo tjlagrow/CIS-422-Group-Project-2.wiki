@@ -7,7 +7,7 @@ One way the user will get better recipe suggestions is by confirming what they a
 Coming very soon, there will be an additional feature which will allow the user to speak into their device which ingredients they have and the application will recognize the foods stated in their speech. The spoken ingredients will be matched with the ingredients seen by the application, and then the confirmed set of foods will be sent to the Recipes API.
 
 ## Multiple Concurrent Users
-Eventually, we want multiple users to be able to sign in to the application and be using our app at the same time.
+Eventually, we want multiple users to be able to sign in to the application and be using our app even when someone else is using it.
 We want our product to be available for use on demand by whomever, whenever.
 
 ## User Preferences
