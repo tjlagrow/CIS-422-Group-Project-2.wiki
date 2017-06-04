@@ -1,6 +1,5 @@
 Beginning guide to using our app. You will need:
 * A device which can take photos of your food.
-* (Optional) A microphone to allow you so say the ingredients that you have.
 
 # Link to the website: http://422hopper.pythonanywhere.com/
 ![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/HomeScreen.jpg)
