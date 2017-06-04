@@ -1,4 +1,4 @@
-Beginning guide to using this "Hoppin'" app. You will need:
+Beginning guide to using our app. You will need:
 * A device which can take photos of your food.
 * (Optional) A microphone to allow you so say the ingredients that you have.
 
