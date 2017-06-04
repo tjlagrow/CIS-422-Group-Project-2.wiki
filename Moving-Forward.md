@@ -2,7 +2,8 @@
 We had many features that we wanted to bring to you, and many came close to shipping with version 1.0 of the application. Here are the features which are in development. Be on the look out for them in our next update!
 
 ## Better Set of Ingredients  
-One way the user will get better recipe suggestions is by confirming what they actually have. In the next iteration of our app, we will have an ingredients table for the user to interact with and filter out suggestions for in ingredients that the user does not actually have!
+One way the user will get better recipe suggestions is by confirming what they actually have. In the next iteration of our app, we will have an ingredients table for the user to interact with and filter out suggestions for in ingredients that the user does not actually have!  
+
 ![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Table.jpg)
 
 ## Ingredients Input by Voice
