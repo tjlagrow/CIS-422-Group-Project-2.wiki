@@ -1,6 +1,6 @@
 # Features We Want to Add in Future Iterations
 ## Better Set of Ingredients  
-One way the user will get better recipe suggestions is by confirming what they actually have. In the next iteration of our app, we will have an ingredients table for the user to interact with and filter out absent ingredients!
+One way the user will get better recipe suggestions is by confirming what they actually have. In the next iteration of our app, we will have an ingredients table for the user to interact with and filter out suggestions for in ingredients that the user does not actually have!
 ![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Table.jpg)
 
 ## Ingredients Input by Voice
