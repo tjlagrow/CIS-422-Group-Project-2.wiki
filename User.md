@@ -3,7 +3,7 @@ Beginning guide to using this "Hoppin'" app. You will need:
 * (Optional) A microphone to allow you so say the ingredients that you have.
 
 # Link to the website: http://422hopper.pythonanywhere.com/
-
+![](https://www.w3schools.com/w3images/fjords.jpg)
 ![](https://files.slack.com/files-pri/T56MFRSEN-F5MNU67G9/homescreen.jpg)
 
 ## 1) Select Photos of Your Food
