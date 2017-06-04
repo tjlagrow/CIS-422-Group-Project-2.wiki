@@ -20,11 +20,15 @@ uploaded from the app to the server. Once again, should you change your mind abo
 ![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Pics%20Uploaded.jpg)
 
 
-Then click on 'Find Foods' and in a matter of seconds our app will detect potential recipes from the uploaded photos.
-![](https://files.slack.com/files-pri/T56MFRSEN-F5NCWL3SR/prompted_message_to_generate_recipes.png)
+Then click on 'Find Foods' and in a matter of seconds our app will detect the ingredients from the uploaded photos.
+![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Prompted%20Message.png)
 
-## 4) View Top Recipes
+
+## 3) Get and View Top Recipes  
+Once we are done determining what foods you have, click 'Generate' to begin getting your recipes.  
+![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Prompted%20Message%20to%20Generate%20Recipes.png)
+
+Shortly after, the recipes will show up on your screen.
+![](https://github.com/tjlagrow/CIS-422-Group-Project-2/blob/master/Other_Files/wiki_images/Show%20Recipe.jpg)
+
 Swipe left and right to view the five best recipes we found from your ingredients. Click on the image of the recipe for a full detail of the recipes. Happy cooking!
-![](https://hopper-jalapeno.slack.com/files/dsu/F5NCWMH3P/show_recipe.jpg)
-
-![](https://files.slack.com/files-pri/T56MFRSEN-F5NCWMH3P/show_recipe.jpg)
