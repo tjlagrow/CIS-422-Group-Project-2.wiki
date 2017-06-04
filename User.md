@@ -3,7 +3,7 @@ Beginning guide to using this "Hoppin'" app. You will need:
 * (Optional) A microphone to allow you so say the ingredients that you have.
 
 # Link to the website: http://422hopper.pythonanywhere.com/
-![](https://www.w3schools.com/w3images/fjords.jpg)
+
 ![](https://files.slack.com/files-pri/T56MFRSEN-F5MNU67G9/homescreen.jpg)
 
 ## 1) Select Photos of Your Food
@@ -23,4 +23,6 @@ Then click on 'Find Foods' and in a matter of seconds our app will detect potent
 
 ## 4) View Top Recipes
 Swipe left and right to view the five best recipes we found from your ingredients. Click on the image of the recipe for a full detail of the recipes. Happy cooking!
+![](https://hopper-jalapeno.slack.com/files/dsu/F5NCWMH3P/show_recipe.jpg)
+
 ![](https://files.slack.com/files-pri/T56MFRSEN-F5NCWMH3P/show_recipe.jpg)
