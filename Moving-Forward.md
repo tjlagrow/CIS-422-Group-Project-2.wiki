@@ -1,4 +1,8 @@
 # Features We Want to Add in Future Iterations
+## Better Set of Ingredients  
+One way the user will get better recipe suggestions is by confirming what they actually have. In the next iteration of our app, we will have an ingredients table for the user to interact with and filter out absent ingredients!
+
+
 ## Ingredients Input by Voice
 Coming very soon, there will be an additional feature which will allow the user to speak into their device which ingredients they have and the application will recognize the foods stated in their speech. The spoken ingredients will be matched with the ingredients seen by the application, and then the confirmed set of foods will be sent to the Recipes API.
 
