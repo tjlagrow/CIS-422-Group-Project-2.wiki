@@ -4,7 +4,7 @@ Beginning guide to using this "Hoppin'" app. You will need:
 
 # Link to the website: http://422hopper.pythonanywhere.com/
 
-![](https://files.slack.com/files-pri/T56MFRSEN-F5MNU67G9/homescreen.jpg)
+[[Other_Files/wiki_images/HomeScreen.jpg]]
 
 ## 1) Select Photos of Your Food
 Click on the 'Add Files' button to select pictures of your food that you would like to find recipes for.
