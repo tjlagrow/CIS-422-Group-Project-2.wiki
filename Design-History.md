@@ -27,7 +27,7 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 
 * Upload pictures from your computer/mobile phone
 * Return to the user recipes using the ingredients they confirmed
-* Let the user confirm the ingredients the Visual AI has found
+* Recipes displayed in a carousel 
 
 ### Back-End
 
