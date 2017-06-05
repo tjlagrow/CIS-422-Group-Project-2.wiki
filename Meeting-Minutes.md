@@ -105,7 +105,7 @@ Image-processing API integrated with the front-end.
 
 _TODO for next meeting:_  
 Implement a way to record audio once the user is done uploading images.
-look into integrating the recipe API with the front end.
+Look into integrating the recipe API with the front end.
 
 **5-25-17**  
 Worked out the use of loading screens for the application.
@@ -122,8 +122,11 @@ Buttons working as intended.
 **5-31-17**  
 Group hackathon day.
 Recipe API integrated with the front end of the application.
-Working to get the speech API working as intended.
+Working to get the speech recording as intended.
 
 **6-1-17**  
 Testing app  
-Finishing up documentation
+Finishing up documentation  
+
+**6-4-17**  
+Meeting to go over our presentation for Tuesday, June 6th.
